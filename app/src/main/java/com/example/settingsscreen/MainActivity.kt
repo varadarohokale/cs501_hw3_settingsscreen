@@ -153,6 +153,6 @@ fun SettingRow(
 
         Spacer(modifier = Modifier.width(8.dp))
 
-        control()
+        Box(modifier = Modifier.align(Alignment.CenterVertically)) { control() }
     }
 }
